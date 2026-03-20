@@ -1,0 +1,20 @@
+To MAINTAIN VENDOR'S LIST....
+
+| Column Name       | Type     | Description                                           |
+| ----------------- | -------- | ----------------------------------------------------- |
+| Vendor Name       | Text     | Name of the Vendor                                    |
+| Category          | Text     | Vendor's Category (Based on your company)             |
+
+
+
+TO MAINTAIN NEWS....
+
+| Column Name       | Type     | Description                                           |
+| ----------------- | -------- | ----------------------------------------------------- |
+| Name              | Text     | Vendor name (e.g., company/source being analyzed)     |
+| Text              | Text     | Extracted news/article content                        |
+| Time              | Datetime | Timestamp of the news/article                         |
+| Link              | URL/Text | Source link of the news                               |
+| analysis text     | Text     | Cleaned/processed text used for analysis              |
+| Score             | Float    | Sentiment score (-1 to +1)                            |
+| Result            | Text     | Final sentiment label (Positive / Neutral / Negative) |

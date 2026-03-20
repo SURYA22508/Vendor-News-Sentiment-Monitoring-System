@@ -1,0 +1,32 @@
+# Web scraping & automation
+selenium==4.18.1
+
+# HTTP requests
+requests==2.31.0
+urllib3==2.2.1
+
+# NLP
+nltk==3.8.1
+
+# Sentence embeddings
+sentence-transformers==2.6.1
+torch>=2.0.0
+
+# Data handling
+pandas==2.2.1
+python-dateutil==2.8.2
+
+# Visualization
+matplotlib==3.8.3
+
+# Web app
+streamlit==1.32.2
+
+# Database
+supabase==2.3.4
+
+# Excel writing
+openpyxl==3.1.2
+
+# Jupyter display (optional but used)
+ipython==8.22.2
